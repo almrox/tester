@@ -1,0 +1,774 @@
+*{
+	margin: 0px;
+	font-family:'Press Start 2p';
+}
+
+#bossselect{
+	background-color: #0071ef;
+	position: relative;
+	width: 100%;
+	height: 950px;
+}
+
+#bossselecttop{
+	height: 75px;
+	display: flex;
+}
+
+#topleft, #topright, #topmiddle{
+	width: 33.3%;
+	height: 75px;
+}
+
+#topmiddle{
+	color: white;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	font-size: 30px;
+}
+
+#topleft, #topright{
+	align-content: center;
+}
+
+#linesmall{
+	border: 0;
+	border-top: solid 2.5px white;
+	margin-top: 3px;
+	margin-bottom: 3px;
+}
+
+#linebigger{
+	border: 0;
+	border-top: solid 4px white;
+}
+
+#bossselectfirstrow{
+	height: 50px;
+	width: 100%;
+	background-color: #0071EF;
+	position: relative;
+	top: 90px;
+}
+
+#skinny, #thick{
+	width: 100%;
+	background-color: #00EBDE;
+	margin-top: 4px;
+	margin-bottom: 4px;
+}
+
+#skinny{
+	height: 2.2px;
+	margin-top: 2.75px;
+	margin-bottom: 2.75px;
+}
+
+#thick{
+	height: 24px;
+}
+
+#bubblemansquare1, #airmansquare1, #quickmansquare1{
+	height: 180px;
+	width: 180px;
+	background-color: white;
+	border: solid 4px black;
+	position: absolute;
+	top: -60px;
+	left: 20.5%;
+	justify-content: center;
+	align-items: center;
+	display: flex;
+}
+
+#airmansquare1{
+	position: absolute;
+	top: -60px;
+	left: 40%;
+}
+
+#quickmansquare1{
+	position: absolute;
+	top: -60px;
+	left: 60.5%;
+}
+
+#bubblemansquare2, #airmansquare2, #quickmansquare2{
+	height: 170px;
+	width: 170px;
+	background-color: cyan;
+	border: solid 2px black;
+	justify-content: center;
+	align-items: center;
+	display: flex;
+}
+
+#bubblemansquare3, #airmansquare3, #quickmansquare3{
+	height: 155px;
+	width: 155px;
+	background-color: cyan;
+	border: solid 4px white;
+	justify-content: center;
+	align-items: center;
+	display: flex;
+}
+
+#headshotholder{
+	height: 145px;
+	width: 145px;
+	justify-content: center;
+	align-items: center;
+	display: flex;
+}
+
+#bubblemanheadshot, #airmanheadshot, #quickmanheadshot{
+	height: 100%;
+	width: 100%;
+}
+
+#blackcornersquare1{
+	height: 18px;
+	width: 18px;
+	position: absolute;
+	top: 0px;
+	left: 0px;
+	background-color: black;
+}
+
+#blackcornersquare2{
+	height: 18px;
+	width: 18px;
+	position: absolute;
+	top: 0px;
+	right: 0px;
+	background-color: black;
+}
+
+#blackcornersquare3{
+	height: 18px;
+	width: 18px;
+	position: absolute;
+	bottom: 0px;
+	left: 0px;
+	background-color: black;
+}
+
+#blackcornersquare4{
+	height: 18px;
+	width: 18px;
+	position: absolute;
+	bottom: 0px;
+	right: 0px;
+	background-color: black;
+}
+
+#bubblemanname{
+	position: absolute;
+	left: 20.5%;
+	top: 133px;
+	width: 180px;
+}
+
+#airmanname{
+	position: absolute;
+	left: 40%;
+	top: 133px;
+	width: 180px;
+}
+
+#quickmanname{
+	position: absolute;
+	left: 60.5%;
+	top: 133px;
+	width: 180px;
+}
+
+#bossnametop{
+	color: white;
+	font-size: 30px;
+}
+
+#bossnamebottom{
+	color: white;
+	font-size: 30px;
+	text-align: right;
+}
+
+#bossselectsecondrow{
+	height: 50px;
+	width: 100%;
+	background-color: #0071EF;
+	position: relative;
+	top: 300px;
+}
+
+#skinny, #thick{
+	width: 100%;
+	background-color: #00EBDE;
+	margin-top: 4px;
+	margin-bottom: 4px;
+}
+
+#skinny{
+	height: 2.2px;
+	margin-top: 2.75px;
+	margin-bottom: 2.75px;
+}
+
+#thick{
+	height: 24px;
+}
+
+#bubblemansquare1, #airmansquare1, #quickmansquare1{
+	height: 180px;
+	width: 180px;
+	background-color: white;
+	border: solid 4px black;
+	position: absolute;
+	top: -60px;
+	left: 20.5%;
+	justify-content: center;
+	align-items: center;
+	display: flex;
+}
+
+#airmansquare1{
+	position: absolute;
+	top: -60px;
+	left: 40%;
+}
+
+#quickmansquare1{
+	position: absolute;
+	top: -60px;
+	left: 60.5%;
+}
+
+#bubblemansquare2, #airmansquare2, #quickmansquare2{
+	height: 170px;
+	width: 170px;
+	background-color: cyan;
+	border: solid 2px black;
+	justify-content: center;
+	align-items: center;
+	display: flex;
+}
+
+#bubblemansquare3, #airmansquare3, #quickmansquare3{
+	height: 155px;
+	width: 155px;
+	background-color: cyan;
+	border: solid 4px white;
+	justify-content: center;
+	align-items: center;
+	display: flex;
+}
+
+#headshotholder{
+	height: 145px;
+	width: 145px;
+	justify-content: center;
+	align-items: center;
+	display: flex;
+}
+
+#bubblemanheadshot, #airmanheadshot, #quickmanheadshot{
+	height: 100%;
+	width: 100%;
+}
+
+#blackcornersquare1{
+	height: 18px;
+	width: 18px;
+	position: absolute;
+	top: 0px;
+	left: 0px;
+	background-color: black;
+}
+
+#blackcornersquare2{
+	height: 18px;
+	width: 18px;
+	position: absolute;
+	top: 0px;
+	right: 0px;
+	background-color: black;
+}
+
+#blackcornersquare3{
+	height: 18px;
+	width: 18px;
+	position: absolute;
+	bottom: 0px;
+	left: 0px;
+	background-color: black;
+}
+
+#blackcornersquare4{
+	height: 18px;
+	width: 18px;
+	position: absolute;
+	bottom: 0px;
+	right: 0px;
+	background-color: black;
+}
+
+#bubblemanname{
+	position: absolute;
+	left: 20.5%;
+	top: 133px;
+	width: 180px;
+}
+
+#airmanname{
+	position: absolute;
+	left: 40%;
+	top: 133px;
+	width: 180px;
+}
+
+#quickmanname{
+	position: absolute;
+	left: 60.5%;
+	top: 133px;
+	width: 180px;
+}
+
+#bossnametop{
+	color: white;
+	font-size: 30px;
+}
+
+#bossnamebottom{
+	color: white;
+	font-size: 30px;
+	text-align: right;
+}
+
+#bossselectthirdrow{
+	height: 50px;
+	width: 100%;
+	background-color: #0071EF;
+	position: relative;
+	top: 510px;
+}
+
+#skinny, #thick{
+	width: 100%;
+	background-color: #00EBDE;
+	margin-top: 4px;
+	margin-bottom: 4px;
+}
+
+#skinny{
+	height: 2.2px;
+	margin-top: 2.75px;
+	margin-bottom: 2.75px;
+}
+
+#thick{
+	height: 24px;
+}
+
+#bubblemansquare1, #airmansquare1, #quickmansquare1{
+	height: 180px;
+	width: 180px;
+	background-color: white;
+	border: solid 4px black;
+	position: absolute;
+	top: -60px;
+	left: 20.5%;
+	justify-content: center;
+	align-items: center;
+	display: flex;
+}
+
+#airmansquare1{
+	position: absolute;
+	top: -60px;
+	left: 40%;
+}
+
+#quickmansquare1{
+	position: absolute;
+	top: -60px;
+	left: 60.5%;
+}
+
+#bubblemansquare2, #airmansquare2, #quickmansquare2{
+	height: 170px;
+	width: 170px;
+	background-color: cyan;
+	border: solid 2px black;
+	justify-content: center;
+	align-items: center;
+	display: flex;
+}
+
+#bubblemansquare3, #airmansquare3, #quickmansquare3{
+	height: 155px;
+	width: 155px;
+	background-color: cyan;
+	border: solid 4px white;
+	justify-content: center;
+	align-items: center;
+	display: flex;
+}
+
+#headshotholder{
+	height: 145px;
+	width: 145px;
+	justify-content: center;
+	align-items: center;
+	display: flex;
+}
+
+#bubblemanheadshot, #airmanheadshot, #quickmanheadshot{
+	height: 100%;
+	width: 100%;
+}
+
+#blackcornersquare1{
+	height: 18px;
+	width: 18px;
+	position: absolute;
+	top: 0px;
+	left: 0px;
+	background-color: black;
+}
+
+#blackcornersquare2{
+	height: 18px;
+	width: 18px;
+	position: absolute;
+	top: 0px;
+	right: 0px;
+	background-color: black;
+}
+
+#blackcornersquare3{
+	height: 18px;
+	width: 18px;
+	position: absolute;
+	bottom: 0px;
+	left: 0px;
+	background-color: black;
+}
+
+#blackcornersquare4{
+	height: 18px;
+	width: 18px;
+	position: absolute;
+	bottom: 0px;
+	right: 0px;
+	background-color: black;
+}
+
+#bubblemanname{
+	position: absolute;
+	left: 20.5%;
+	top: 133px;
+	width: 180px;
+}
+
+#airmanname{
+	position: absolute;
+	left: 40%;
+	top: 133px;
+	width: 180px;
+}
+
+#quickmanname{
+	position: absolute;
+	left: 60.5%;
+	top: 133px;
+	width: 180px;
+}
+
+#bossnametop{
+	color: white;
+	font-size: 30px;
+}
+
+#bossnamebottom{
+	color: white;
+	font-size: 30px;
+	text-align: right;
+}
+
+#lastlines{
+	height: 30px;
+	width: 100%;
+	align-content: center;
+	position: absolute;
+	bottom: 0px;
+	left: 0px;
+}
+
+#metalman{
+	background-color: rgb(220, 40, 75);
+}
+
+#quickman{
+	background-color: #A00000;
+}
+
+#bubbleman{
+	background-color: #00A000;
+}
+
+#woodman{
+	background-color: #3A7D44;
+}
+
+#airman{
+	background-color: #6EC1E4;
+}
+
+#heatman{
+	background-color: #D7263D;
+}
+
+#crashman{
+	background-color: #FF7F11;
+}
+
+#flashman{
+	background-color: #5BC0EB;
+}
+
+#drwily{
+	background-color: #5A189A;
+}
+
+#bossheader{
+	height: 250px;
+	width: 100%;
+	display: flex;
+	border-bottom: dashed 5px white;
+	background-color: black;
+}
+
+#megamanlogo{
+	height: 250px;
+	width: 25%;
+}
+
+#bossname{
+	height: 250px;
+	width: 75%;
+	align-items: center;
+	justify-content: center;
+	display: flex;
+	font-size: 110px;
+	color: white;
+	text-shadow: 5px 5px 0px black;
+}
+
+a{
+	text-decoration: none;
+	color: white;
+	font-size: 10px;
+	margin-left: 2px;
+	margin-right: 2px;
+}
+
+nav{
+	margin-top: 10px;
+	text-align: center;
+	margin-bottom: 10px;
+	text-shadow: 2px 2px 0px black;
+}
+
+#bossvideo{
+	height: 400px;
+	width: 100%;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+#metalmanstage{
+	border: inset 5px #f8b702;
+}
+
+#quickmanstage{
+	border: inset 5px #f8b702;
+}
+
+#bubblemanstage{
+	border: inset 5px #10BC10;
+}
+
+#woodmanstage{
+	border: inset 5px #6FA879;
+}
+
+#airmanstage{
+	border: inset 5px #9ED8F0;
+}
+
+#heatmanstage{
+	border: inset 5px #E56A78;
+}
+
+#crashmanstage{
+	border: inset 5px #FFAA5C;
+}
+
+#flashmanstage{
+	border: inset 5px #8FD6F3;
+}
+
+#drwilystage{
+	border: inset 5px #8E5CC2;
+}
+
+#bossinfo{
+	width: 100%;
+	height: 300px;
+	display: flex;
+}
+
+#description{
+	width: 75%;
+	height: 300px;
+	color: white;
+	text-shadow: 2px 2px 0px black;
+	margin-left: 20px;
+}
+
+#characterphoto{
+	width: 25%;
+	height: 300px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+#metalmanphoto, #quickmanphoto, #bubblemanphoto, #woodmanphoto, #airmanphoto, #heatmanphoto, #crashmanphoto, #flashmanphoto, #drwilyphoto{
+	background-color: #fff;
+}
+
+#metalmanphoto{
+	border: inset 5px #f8b702;
+}
+
+#quickmanphoto{
+	border: inset 5px #f8b702;
+}
+
+#bubblemanphoto{
+	border: inset 5px #10BC10;
+}
+
+#woodmanphoto{
+	border: inset 5px #6FA879;
+}
+
+#airmanphoto{
+	border: inset 5px #9ED8F0;
+}
+
+#heatmanphoto{
+	border: inset 5px #E56A78;
+}
+
+#crashmanphoto{
+	border: inset 5px #FFAA5C;
+}
+
+#flashmanphoto{
+	border: inset 5px #8FD6F3;
+}
+
+#drwilyphoto{
+	border: inset 5px #8E5CC2;
+}
+
+footer{
+	color: white;
+	width: 100%;
+	height: 200px;
+}
+
+#footertop{
+	width: 100%;
+	height: 100px;
+	display: flex;
+}
+
+#icons{
+	height: 100px;
+	width: 50%;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+#icons a{
+	margin-left: 10px;
+	margin-right: 10px;
+}
+
+#credits{
+	height: 100px;
+	width: 50%;
+	text-align: center;
+	text-shadow: 2px 2px 0px black;
+}
+
+#otherpicture img{
+	background-color: white;
+}
+
+#metalmanphoto2{
+	margin-left: 30px;
+	border: inset 5px #f8b702;
+}
+
+#quickmanphoto2{
+	margin-left: 30px;
+	border: inset 5px #f8b702;
+}
+
+#bubblemanphoto2{
+	margin: 30px;
+	border: inset 5px #10BC10;
+}
+
+#woodmanphoto2{
+	margin: 30px;
+	border: inset 5px #6FA879;
+}
+
+#airmanphoto2{
+	margin: 30px;
+	border: inset 5px #9ED8F0;
+}
+
+#heatmanphoto2{
+	margin: 30px;
+	border: inset 5px #E56A78;
+}
+
+#crashmanphoto2{
+	margin: 30px;
+	border: inset 5px #FFAA5C;
+}
+
+#flashmanphoto2{
+	margin: 30px;
+	border: inset 5px #8FD6F3;
+}
+
+#drwilyphoto2{
+	margin: 30px;
+	border: inset 5px #8E5CC2;
+}
+
+#legallinks{
+	text-align: center;
+	text-shadow: 2px 2px 0px black;
+}
